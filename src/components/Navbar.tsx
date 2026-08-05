@@ -161,9 +161,9 @@ export function Navbar() {
         </div>
 
         <div className="hidden md:block">
-          <Link to="/contato" className="btn-primary btn-shine text-[13px] py-2.5 px-5">
+          <a href="https://wa.me/5511956919579" className="btn-primary btn-shine text-[13px] py-2.5 px-5">
             Inicie agora
-          </Link>
+          </a>
         </div>
 
         <button
@@ -215,9 +215,9 @@ export function Navbar() {
           <Link to="/sobre" className="py-3 text-lg border-b border-white/[0.06] text-foreground/90">Sobre a WEZZEN</Link>
           <Link to="/contato" className="py-3 text-lg border-b border-white/[0.06] text-foreground/90">Contato</Link>
 
-          <Link to="/contato" className="btn-primary btn-shine mt-6 justify-center">
+          <a href="https://wa.me/5511956919579" className="btn-primary btn-shine mt-6 justify-center">
             Inicie agora
-          </Link>
+          </a>
         </div>
       </div>
     </header>
