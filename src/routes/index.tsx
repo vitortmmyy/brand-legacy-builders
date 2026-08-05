@@ -123,9 +123,9 @@ function Hero() {
           </Reveal>
           <Reveal delay={900}>
             <div className="mt-10 flex flex-wrap sm:flex-nowrap items-center gap-4">
-              <Link to="/contato" className="btn-primary btn-shine">
+              <a href="https://wa.me/5511956919579" target="_blank" rel="noopener noreferrer" className="btn-primary btn-shine">
                 Iniciar minha aplicação <ArrowRight size={16} />
-              </Link>
+              </a>
               <Link to="/servicos" className="btn-ghost">Conhecer a metodologia</Link>
               <img
                 src={logomarkImg.url}

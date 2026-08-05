@@ -190,7 +190,7 @@ function SobrePage() {
               </p>
             </Reveal>
             <div className="mt-10">
-              <Link to="/servicos" className="btn-ghost">Conhecer nossas soluções <ArrowRight size={14} /></Link>
+              <Link to="/servicos" hash="solucoes" className="btn-ghost">Conhecer nossas soluções <ArrowRight size={14} /></Link>
             </div>
           </div>
         </div>
@@ -331,7 +331,7 @@ function SobrePage() {
             <Link to="/contato" className="btn-primary btn-shine">
               Aplicar para Founders Edition <ArrowRight size={14} />
             </Link>
-            <Link to="/servicos" className="btn-ghost">Conhecer nossas soluções</Link>
+            <Link to="/servicos" hash="solucoes" className="btn-ghost">Conhecer nossas soluções</Link>
           </div>
         </div>
       </section>
