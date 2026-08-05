@@ -328,9 +328,9 @@ function SobrePage() {
             Toda grande carreira merece uma estrutura capaz de acompanhar sua evolução. Se você acredita que sua marca deve crescer na mesma velocidade da sua performance, queremos conhecer sua história.
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
-            <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">
+            <Link to="/contato" className="btn-primary btn-shine">
               Aplicar para Founders Edition <ArrowRight size={14} />
-            </a>
+            </Link>
             <Link to="/servicos" className="btn-ghost">Conhecer nossas soluções</Link>
           </div>
         </div>

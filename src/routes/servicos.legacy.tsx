@@ -239,7 +239,7 @@ function LegacyPage() {
             Conquistas esportivas escrevem capítulos importantes. Uma marca institucional garante que essa história continue sendo lembrada muito depois do último resultado. Se você acredita que seu legado merece uma estrutura construída com a mesma dedicação da sua carreira, queremos conhecer sua trajetória.
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
-            <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">Aplicar para Founders Edition <ArrowRight size={14} /></a>
+            <Link to="/contato" className="btn-primary btn-shine">Aplicar para Founders Edition <ArrowRight size={14} /></Link>
             <Link to="/servicos" className="btn-ghost">Conhecer toda a metodologia WEZZEN™</Link>
           </div>
         </div>

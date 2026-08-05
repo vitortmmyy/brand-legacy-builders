@@ -123,9 +123,9 @@ function Hero() {
           </Reveal>
           <Reveal delay={900}>
             <div className="mt-10 flex flex-wrap sm:flex-nowrap items-center gap-4">
-              <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">
+              <Link to="/contato" className="btn-primary btn-shine">
                 Iniciar minha aplicação <ArrowRight size={16} />
-              </a>
+              </Link>
               <Link to="/servicos" className="btn-ghost">Conhecer a metodologia</Link>
               <img
                 src={logomarkImg.url}
@@ -452,9 +452,9 @@ function FinalCta() {
               Aplicações abertas para atletas selecionados. Processo confidencial, sob análise.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">
+              <Link to="/contato" className="btn-primary btn-shine">
                 Aplicar para Founders Edition <ArrowRight size={16} />
-              </a>
+              </Link>
               <Link to="/sobre" className="btn-ghost">Sobre a WEZZEN</Link>
             </div>
           </div>

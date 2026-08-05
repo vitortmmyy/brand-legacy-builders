@@ -107,7 +107,7 @@ function ServicosIndex() {
             Iniciamos toda trajetória com um diagnóstico estratégico para identificar em qual estágio da metodologia sua marca se encontra.
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
-            <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></a>
+            <Link to="/contato" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></Link>
             <Link to="/sobre" className="btn-ghost">Conhecer a WEZZEN</Link>
           </div>
         </div>

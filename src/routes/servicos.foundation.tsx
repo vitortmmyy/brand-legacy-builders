@@ -60,7 +60,7 @@ function FoundationPage() {
           </Reveal>
           <Reveal delay={320}>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></a>
+              <Link to="/contato" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></Link>
               <Link to="/servicos" className="btn-ghost">Conhecer a metodologia</Link>
             </div>
           </Reveal>
@@ -180,7 +180,7 @@ function FoundationPage() {
             O reconhecimento conquistado dentro da competição merece uma marca preparada para sustentá-lo fora dela. Comece construindo os fundamentos certos.
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
-            <a href="https://wa.me/5511956919579" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></a>
+            <Link to="/contato" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></Link>
             <Link to="/servicos/ascent" className="btn-ghost">Conhecer o WEZZEN ASCENT™</Link>
           </div>
         </div>
