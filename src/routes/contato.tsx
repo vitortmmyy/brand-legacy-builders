@@ -148,6 +148,9 @@ function ContatoPage() {
                     Obrigado. Recebemos sua aplicação e retornaremos em até 48h úteis.
                   </p>
                 )}
+                {status === "error" && (
+                  <p className="text-sm text-destructive">{errorMsg}</p>
+                )}
               </form>
             </Reveal>
           </div>
@@ -175,20 +178,28 @@ function ContatoPage() {
 }
 
 function Field({
-  name, label, type = "text", textarea = false, error,
+  name, label, type = "text", textarea = false, error, placeholder, mask,
 }: {
-  name: string; label: string; type?: string; textarea?: boolean; error?: string;
+  name: string; label: string; type?: string; textarea?: boolean; error?: string; placeholder?: string; mask?: "whatsapp";
 }) {
   const base =
-    "w-full bg-transparent border-b border-white/10 focus:border-white/50 outline-none py-3 text-base placeholder:text-subtle transition-colors";
+    "w-full bg-transparent border-b outline-none py-3 text-base placeholder:text-subtle transition-colors";
+  const state = error
+    ? " border-destructive text-destructive focus:border-destructive placeholder:text-destructive/60"
+    : " border-white/10 focus:border-white/50";
+  const onInput = mask === "whatsapp"
+    ? (e: React.FormEvent<HTMLInputElement>) => {
+        e.currentTarget.value = formatWhatsapp(e.currentTarget.value);
+      }
+    : undefined;
   return (
     <label className="block">
-      <span className="eyebrow">{label}</span>
+      <span className={"eyebrow" + (error ? " text-destructive" : "")}>{label}</span>
       <div className="mt-2">
         {textarea ? (
-          <textarea name={name} rows={4} className={base + " resize-none"} />
+          <textarea name={name} rows={4} placeholder={placeholder} aria-invalid={!!error} className={base + state + " resize-none"} />
         ) : (
-          <input name={name} type={type} className={base} />
+          <input name={name} type={type} placeholder={placeholder} aria-invalid={!!error} onInput={onInput} className={base + state} />
         )}
       </div>
       {error && <span className="mt-2 block text-xs text-destructive">{error}</span>}
