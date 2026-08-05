@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { useServerFn } from "@tanstack/react-start";
 import { ArrowRight, Mail, MessageCircle, Instagram, MapPin } from "lucide-react";
-import { z } from "zod";
 import { Reveal } from "../components/Reveal";
+import { contactSchema, formatWhatsapp } from "../lib/contact-schema";
+import { submitContact } from "../lib/contact.functions";
 
 export const Route = createFileRoute("/contato")({
   head: () => ({
@@ -18,14 +20,8 @@ export const Route = createFileRoute("/contato")({
   component: ContatoPage,
 });
 
-const schema = z.object({
-  nome: z.string().trim().min(2, "Informe seu nome").max(100),
-  email: z.string().trim().email("E-mail inválido").max(200),
-  whatsapp: z.string().trim().min(8, "Informe seu WhatsApp").max(40),
-  esporte: z.string().trim().min(2, "Informe seu esporte").max(100),
-  objetivo: z.string().trim().min(2, "Informe seu objetivo").max(200),
-  mensagem: z.string().trim().min(10, "Escreva uma mensagem").max(2000),
-});
+const schema = contactSchema;
+
 
 const FAQ = [
   { q: "Qual o tempo de resposta?", a: "Respondemos aplicações em até 24h úteis." },
