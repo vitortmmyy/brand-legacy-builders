@@ -37,7 +37,8 @@ function ContatoPage() {
 
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const fd = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const fd = new FormData(form);
     const data = Object.fromEntries(fd.entries());
     const parsed = schema.safeParse(data);
     if (!parsed.success) {
@@ -55,7 +56,7 @@ function ContatoPage() {
     try {
       await send({ data: parsed.data });
       setStatus("success");
-      e.currentTarget.reset();
+      form.reset();
     } catch (err) {
       console.error(err);
       setErrorMsg("Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp.");
