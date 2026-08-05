@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { useServerFn } from "@tanstack/react-start";
 import { ArrowRight, Mail, MessageCircle, Instagram, MapPin } from "lucide-react";
-import { z } from "zod";
 import { Reveal } from "../components/Reveal";
+import { contactSchema, formatWhatsapp } from "../lib/contact-schema";
+import { submitContact } from "../lib/contact.functions";
 
 export const Route = createFileRoute("/contato")({
   head: () => ({
@@ -18,14 +20,8 @@ export const Route = createFileRoute("/contato")({
   component: ContatoPage,
 });
 
-const schema = z.object({
-  nome: z.string().trim().min(2, "Informe seu nome").max(100),
-  email: z.string().trim().email("E-mail inválido").max(200),
-  whatsapp: z.string().trim().min(8, "Informe seu WhatsApp").max(40),
-  esporte: z.string().trim().min(2, "Informe seu esporte").max(100),
-  objetivo: z.string().trim().min(2, "Informe seu objetivo").max(200),
-  mensagem: z.string().trim().min(10, "Escreva uma mensagem").max(2000),
-});
+const schema = contactSchema;
+
 
 const FAQ = [
   { q: "Qual o tempo de resposta?", a: "Respondemos aplicações em até 24h úteis." },
@@ -36,10 +32,13 @@ const FAQ = [
 function ContatoPage() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errorMsg, setErrorMsg] = useState("");
+  const send = useServerFn(submitContact);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const fd = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const fd = new FormData(form);
     const data = Object.fromEntries(fd.entries());
     const parsed = schema.safeParse(data);
     if (!parsed.success) {
@@ -48,12 +47,23 @@ function ContatoPage() {
         errs[String(issue.path[0])] = issue.message;
       }
       setErrors(errs);
+      setStatus("idle");
       return;
     }
     setErrors({});
+    setErrorMsg("");
     setStatus("loading");
-    setTimeout(() => setStatus("success"), 900);
+    try {
+      await send({ data: parsed.data });
+      setStatus("success");
+      form.reset();
+    } catch (err) {
+      console.error(err);
+      setErrorMsg("Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp.");
+      setStatus("error");
+    }
   };
+
 
   return (
     <div>
@@ -117,7 +127,7 @@ function ContatoPage() {
                 <div className="grid md:grid-cols-2 gap-6">
                   <Field name="nome" label="Nome" error={errors.nome} />
                   <Field name="email" label="E-mail" type="email" error={errors.email} />
-                  <Field name="whatsapp" label="WhatsApp" error={errors.whatsapp} />
+                  <Field name="whatsapp" label="WhatsApp (com DDD)" placeholder="11 91234-5678" mask="whatsapp" error={errors.whatsapp} />
                   <Field name="esporte" label="Esporte / Modalidade" error={errors.esporte} />
                 </div>
                 <Field name="objetivo" label="Objetivo principal" error={errors.objetivo} />
@@ -138,6 +148,9 @@ function ContatoPage() {
                   <p className="text-sm text-muted-foreground">
                     Obrigado. Recebemos sua aplicação e retornaremos em até 48h úteis.
                   </p>
+                )}
+                {status === "error" && (
+                  <p className="text-sm text-destructive">{errorMsg}</p>
                 )}
               </form>
             </Reveal>
@@ -166,20 +179,28 @@ function ContatoPage() {
 }
 
 function Field({
-  name, label, type = "text", textarea = false, error,
+  name, label, type = "text", textarea = false, error, placeholder, mask,
 }: {
-  name: string; label: string; type?: string; textarea?: boolean; error?: string;
+  name: string; label: string; type?: string; textarea?: boolean; error?: string; placeholder?: string; mask?: "whatsapp";
 }) {
   const base =
-    "w-full bg-transparent border-b border-white/10 focus:border-white/50 outline-none py-3 text-base placeholder:text-subtle transition-colors";
+    "w-full bg-transparent border-b outline-none py-3 text-base placeholder:text-subtle transition-colors";
+  const state = error
+    ? " border-destructive text-destructive focus:border-destructive placeholder:text-destructive/60"
+    : " border-white/10 focus:border-white/50";
+  const onInput = mask === "whatsapp"
+    ? (e: React.FormEvent<HTMLInputElement>) => {
+        e.currentTarget.value = formatWhatsapp(e.currentTarget.value);
+      }
+    : undefined;
   return (
     <label className="block">
-      <span className="eyebrow">{label}</span>
+      <span className={"eyebrow" + (error ? " text-destructive" : "")}>{label}</span>
       <div className="mt-2">
         {textarea ? (
-          <textarea name={name} rows={4} className={base + " resize-none"} />
+          <textarea name={name} rows={4} placeholder={placeholder} aria-invalid={!!error} className={base + state + " resize-none"} />
         ) : (
-          <input name={name} type={type} className={base} />
+          <input name={name} type={type} placeholder={placeholder} aria-invalid={!!error} onInput={onInput} className={base + state} />
         )}
       </div>
       {error && <span className="mt-2 block text-xs text-destructive">{error}</span>}
