@@ -66,7 +66,7 @@ function ServicosIndex() {
         </div>
       </section>
 
-      <section className="py-24">
+      <section id="solucoes" className="py-24">
         <div className="container-editorial grid md:grid-cols-3 gap-4">
           {SOLUTIONS.map((s, i) => (
             <Reveal key={s.to} delay={i * 80}>
@@ -107,7 +107,7 @@ function ServicosIndex() {
             Iniciamos toda trajetória com um diagnóstico estratégico para identificar em qual estágio da metodologia sua marca se encontra.
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
-            <Link to="/contato" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size={14} /></Link>
+            <a href="https://wa.me/5511956919579" target="_blank" rel="noopener noreferrer" className="btn-primary btn-shine">Iniciar diagnóstico <ArrowRight size=14 /></a>
             <Link to="/sobre" className="btn-ghost">Conhecer a WEZZEN</Link>
           </div>
         </div>
