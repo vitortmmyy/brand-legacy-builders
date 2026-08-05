@@ -32,8 +32,10 @@ const FAQ = [
 function ContatoPage() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errorMsg, setErrorMsg] = useState("");
+  const send = useServerFn(submitContact);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
     const data = Object.fromEntries(fd.entries());
@@ -44,12 +46,23 @@ function ContatoPage() {
         errs[String(issue.path[0])] = issue.message;
       }
       setErrors(errs);
+      setStatus("idle");
       return;
     }
     setErrors({});
+    setErrorMsg("");
     setStatus("loading");
-    setTimeout(() => setStatus("success"), 900);
+    try {
+      await send({ data: parsed.data });
+      setStatus("success");
+      e.currentTarget.reset();
+    } catch (err) {
+      console.error(err);
+      setErrorMsg("Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp.");
+      setStatus("error");
+    }
   };
+
 
   return (
     <div>
