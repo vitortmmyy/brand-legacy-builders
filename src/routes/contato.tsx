@@ -126,7 +126,7 @@ function ContatoPage() {
                 <div className="grid md:grid-cols-2 gap-6">
                   <Field name="nome" label="Nome" error={errors.nome} />
                   <Field name="email" label="E-mail" type="email" error={errors.email} />
-                  <Field name="whatsapp" label="WhatsApp" error={errors.whatsapp} />
+                  <Field name="whatsapp" label="WhatsApp (com DDD)" placeholder="11 91234-5678" mask="whatsapp" error={errors.whatsapp} />
                   <Field name="esporte" label="Esporte / Modalidade" error={errors.esporte} />
                 </div>
                 <Field name="objetivo" label="Objetivo principal" error={errors.objetivo} />
