@@ -59,7 +59,7 @@ function SobrePage() {
           </Reveal>
           <Reveal delay={220}>
             <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-3xl leading-relaxed">
-              A WEZZEN SPORTS™ nasceu para transformar atletas em marcas institucionais capazes de construir autoridade, atrair oportunidades e permanecer relevantes muito depois do último campeonato.
+              A WEZZEN SPORTS nasceu para transformar atletas em marcas institucionais capazes de construir autoridade, atrair oportunidades e permanecer relevantes muito depois do último campeonato.
             </p>
           </Reveal>
           <Reveal delay={300}>
