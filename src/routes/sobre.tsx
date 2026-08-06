@@ -141,7 +141,7 @@ function SobrePage() {
           {[
             { h: "Missão", p: "Transformar atletas em marcas institucionais preparadas para gerar autoridade, atrair patrocinadores e construir valor de mercado." },
             { h: "Visão",  p: "Ser referência internacional em arquitetura de marca para atletas, elevando o padrão do branding esportivo ao nível das grandes instituições globais." },
-            { h: "Valores", p: "Quatro princípios inegociáveis que orientam cada decisão da WEZZEN SPORTS™." },
+            { h: "Valores", p: "Quatro princípios inegociáveis que orientam cada decisão da WEZZEN SPORTS." },
           ].map((b, i) => (
             <Reveal key={b.h} delay={i * 100}>
               <div>
