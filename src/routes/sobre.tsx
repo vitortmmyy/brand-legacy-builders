@@ -28,8 +28,8 @@ const TIMELINE = [
   { y: "2021", d: "Primeiros estudos em branding institucional e design editorial." },
   { y: "2023", d: "Consolidação da atuação em identidade institucional." },
   { y: "2024", d: "Especialização em branding aplicado ao esporte." },
-  { y: "2025", d: "Nascimento da metodologia WEZZEN™." },
-  { y: "2026", d: "Estruturação completa do ecossistema WEZZEN SPORTS™." },
+  { y: "2025", d: "Nascimento da metodologia WEZZEN." },
+  { y: "2026", d: "Estruturação completa do ecossistema WEZZEN SPORTS." },
 ];
 
 function scrollToFounder(e: React.MouseEvent<HTMLAnchorElement>) {
@@ -45,7 +45,7 @@ function SobrePage() {
       <section className="pt-40 pb-32 border-b border-white/[0.06]">
         <div className="container-editorial">
           <Reveal>
-            <div className="eyebrow">SOBRE A WEZZEN SPORTS™</div>
+            <div className="eyebrow">SOBRE A WEZZEN SPORTS</div>
             <h1 className="mt-6 text-[clamp(40px,6.8vw,104px)] font-light leading-[0.98] tracking-[-0.04em] text-balance max-w-5xl">
               Muito além do design.
               <br />
@@ -59,7 +59,7 @@ function SobrePage() {
           </Reveal>
           <Reveal delay={220}>
             <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-3xl leading-relaxed">
-              A WEZZEN SPORTS™ nasceu para transformar atletas em marcas institucionais capazes de construir autoridade, atrair oportunidades e permanecer relevantes muito depois do último campeonato.
+              A WEZZEN SPORTS nasceu para transformar atletas em marcas institucionais capazes de construir autoridade, atrair oportunidades e permanecer relevantes muito depois do último campeonato.
             </p>
           </Reveal>
           <Reveal delay={300}>
@@ -79,7 +79,7 @@ function SobrePage() {
       <section className="py-32">
         <div className="container-editorial grid md:grid-cols-12 gap-12">
           <div className="md:col-span-4">
-            <div className="eyebrow">Manifesto</div>
+            <div className="eyebrow">&nbsp;</div>
             <h2 className="mt-4 text-3xl md:text-4xl font-light tracking-[-0.03em] leading-[1.05]">
               Performance constrói resultados.
               <br />
@@ -118,7 +118,7 @@ function SobrePage() {
           <div className="md:col-span-8">
             <Reveal>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                A WEZZEN SPORTS™ surgiu ao observar uma realidade recorrente no esporte profissional. Atletas extraordinários conquistavam títulos, reconhecimento e visibilidade, mas permaneciam sem uma estrutura de marca capaz de transformar essas conquistas em oportunidades duradouras.
+                A WEZZEN SPORTS surgiu ao observar uma realidade recorrente no esporte profissional. Atletas extraordinários conquistavam títulos, reconhecimento e visibilidade, mas permaneciam sem uma estrutura de marca capaz de transformar essas conquistas em oportunidades duradouras.
               </p>
             </Reveal>
             <Reveal delay={120}>
@@ -128,7 +128,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={200}>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                Foi dessa diferença que nasceu a WEZZEN. Uma empresa construída para desenvolver arquitetura de marca voltada exclusivamente ao universo esportivo.
+                Foi dessa diferença que nasceu a Wezzen Sports. Uma empresa construída para desenvolver arquitetura de marca voltada exclusivamente ao universo esportivo.
               </p>
             </Reveal>
           </div>
@@ -141,7 +141,7 @@ function SobrePage() {
           {[
             { h: "Missão", p: "Transformar atletas em marcas institucionais preparadas para gerar autoridade, atrair patrocinadores e construir valor de mercado." },
             { h: "Visão",  p: "Ser referência internacional em arquitetura de marca para atletas, elevando o padrão do branding esportivo ao nível das grandes instituições globais." },
-            { h: "Valores", p: "Quatro princípios inegociáveis que orientam cada decisão da WEZZEN SPORTS™." },
+            { h: "Valores", p: "Quatro princípios inegociáveis que orientam cada decisão da WEZZEN SPORTS." },
           ].map((b, i) => (
             <Reveal key={b.h} delay={i * 100}>
               <div>
@@ -170,13 +170,13 @@ function SobrePage() {
           <div className="md:col-span-4">
             <div className="eyebrow">Metodologia Proprietária</div>
             <h2 className="mt-4 text-3xl md:text-4xl font-light tracking-[-0.03em] leading-[1.1]">
-              Antes da execução, existe estratégia.
+              Antes da execução, existe&nbsp; a estratégia.
             </h2>
           </div>
           <div className="md:col-span-8">
             <Reveal>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                A metodologia WEZZEN™ nasceu da convergência entre branding institucional, cultura editorial, design estratégico e esporte de alto rendimento.
+                A metodologia Wezzen nasceu da convergência entre branding institucional, cultura editorial, design estratégico e esporte de alto rendimento.
               </p>
             </Reveal>
             <Reveal delay={120}>
@@ -212,17 +212,17 @@ function SobrePage() {
             <Reveal>
               <div className="eyebrow">Fundador</div>
               <h2 className="mt-6 text-[clamp(32px,5.2vw,72px)] font-light leading-[1.02] tracking-[-0.035em] text-balance">
-                Conheça quem idealizou a <span className="text-muted-foreground">WEZZEN SPORTS™</span>.
+                Conheça quem idealizou a <span className="text-muted-foreground">WEZZEN SPORTS</span>.
               </h2>
             </Reveal>
             <Reveal delay={150}>
               <p className="mt-8 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                A WEZZEN SPORTS™ nasceu da inquietação de transformar branding em infraestrutura para atletas.
+                A Wezzen Sports nasceu da inquietação de transformar branding em infraestrutura para atletas.
               </p>
             </Reveal>
             <Reveal delay={220}>
               <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Seu fundador reúne experiência em design estratégico, construção de identidades institucionais e pesquisa contínua sobre posicionamento esportivo.
+                Vitor reuniu experiência em design estratégico, construção de identidades institucionais e pesquisa contínua sobre posicionamento esportivo.
               </p>
             </Reveal>
             <Reveal delay={280}>
@@ -232,7 +232,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={340}>
               <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Essa visão deu origem à metodologia WEZZEN™.
+                Essa visão deu origem à metodologia WEZZEN.
               </p>
             </Reveal>
           </div>
@@ -297,7 +297,7 @@ function SobrePage() {
             <div className="glass-panel p-10 h-full">
               <div className="eyebrow">Nossa filosofia</div>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                "Resultados conquistam reconhecimento. Marcas conquistam permanência. Nosso trabalho é desenvolver estruturas capazes de transformar conquistas esportivas em patrimônio institucional."
+                "Nosso trabalho é desenvolver estruturas capazes de transformar conquistas esportivas em patrimônio institucional."
               </p>
             </div>
           </Reveal>
@@ -318,7 +318,7 @@ function SobrePage() {
       {/* CTA FINAL */}
       <section className="py-32">
         <div className="container-editorial glass-panel px-8 md:px-16 py-20 text-center">
-          <div className="eyebrow">FOUNDERS EDITION</div>
+          <div className="eyebrow">&nbsp;</div>
           <h2 className="mt-6 text-[clamp(28px,4vw,52px)] font-light leading-[1.05] tracking-[-0.03em] max-w-3xl mx-auto text-balance">
             Sua história já começou.
             <br />
@@ -329,7 +329,7 @@ function SobrePage() {
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
             <Link to="/contato" className="btn-primary btn-shine">
-              Aplicar para Founders Edition <ArrowRight size={14} />
+              Aplicar Diagnóstico <ArrowRight size={14} />
             </Link>
             <Link to="/servicos" hash="solucoes" className="btn-ghost">Conhecer nossas soluções</Link>
           </div>
