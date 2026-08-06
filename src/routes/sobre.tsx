@@ -45,7 +45,7 @@ function SobrePage() {
       <section className="pt-40 pb-32 border-b border-white/[0.06]">
         <div className="container-editorial">
           <Reveal>
-            <div className="eyebrow">SOBRE A WEZZEN SPORTS™</div>
+            <div className="eyebrow">SOBRE A WEZZEN SPORTS</div>
             <h1 className="mt-6 text-[clamp(40px,6.8vw,104px)] font-light leading-[0.98] tracking-[-0.04em] text-balance max-w-5xl">
               Muito além do design.
               <br />
