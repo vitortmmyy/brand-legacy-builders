@@ -297,7 +297,7 @@ function SobrePage() {
             <div className="glass-panel p-10 h-full">
               <div className="eyebrow">Nossa filosofia</div>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                "Resultados conquistam reconhecimento. Marcas conquistam permanência. Nosso trabalho é desenvolver estruturas capazes de transformar conquistas esportivas em patrimônio institucional."
+                "Nosso trabalho é desenvolver estruturas capazes de transformar conquistas esportivas em patrimônio institucional."
               </p>
             </div>
           </Reveal>
