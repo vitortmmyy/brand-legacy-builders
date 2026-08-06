@@ -28,8 +28,8 @@ const TIMELINE = [
   { y: "2021", d: "Primeiros estudos em branding institucional e design editorial." },
   { y: "2023", d: "Consolidação da atuação em identidade institucional." },
   { y: "2024", d: "Especialização em branding aplicado ao esporte." },
-  { y: "2025", d: "Nascimento da metodologia WEZZEN™." },
-  { y: "2026", d: "Estruturação completa do ecossistema WEZZEN SPORTS™." },
+  { y: "2025", d: "Nascimento da metodologia WEZZEN." },
+  { y: "2026", d: "Estruturação completa do ecossistema WEZZEN SPORTS." },
 ];
 
 function scrollToFounder(e: React.MouseEvent<HTMLAnchorElement>) {
