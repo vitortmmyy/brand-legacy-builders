@@ -128,7 +128,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={200}>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                Foi dessa diferença que nasceu a WEZZEN. Uma empresa construída para desenvolver arquitetura de marca voltada exclusivamente ao universo esportivo.
+                Foi dessa diferença que nasceu a Wezzen Sports. Uma empresa construída para desenvolver arquitetura de marca voltada exclusivamente ao universo esportivo.
               </p>
             </Reveal>
           </div>
