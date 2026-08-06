@@ -53,11 +53,9 @@ export function Navbar() {
     >
       <nav className="container-editorial flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group" aria-label="WEZZEN SPORTS home">
-          <span className="text-[15px] font-semibold tracking-[0.14em]">
-            WEZZEN<span className="text-muted-foreground font-light"> SPORTS</span>
-            <sup className="text-[9px] ml-0.5 text-subtle">™</sup>
-          </span>
+          <img src={wordmark.url} alt="WEZZEN SPORTS" className="h-7 w-auto" />
         </Link>
+
 
         <div className="hidden md:flex items-center gap-1">
           <Link
