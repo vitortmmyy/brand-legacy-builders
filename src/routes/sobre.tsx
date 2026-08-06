@@ -222,7 +222,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={220}>
               <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Seu fundador reúne experiência em design estratégico, construção de identidades institucionais e pesquisa contínua sobre posicionamento esportivo.
+                Vitor reuniu experiência em design estratégico, construção de identidades institucionais e pesquisa contínua sobre posicionamento esportivo.
               </p>
             </Reveal>
             <Reveal delay={280}>
