@@ -118,7 +118,7 @@ function SobrePage() {
           <div className="md:col-span-8">
             <Reveal>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                A WEZZEN SPORTS™ surgiu ao observar uma realidade recorrente no esporte profissional. Atletas extraordinários conquistavam títulos, reconhecimento e visibilidade, mas permaneciam sem uma estrutura de marca capaz de transformar essas conquistas em oportunidades duradouras.
+                A WEZZEN SPORTS surgiu ao observar uma realidade recorrente no esporte profissional. Atletas extraordinários conquistavam títulos, reconhecimento e visibilidade, mas permaneciam sem uma estrutura de marca capaz de transformar essas conquistas em oportunidades duradouras.
               </p>
             </Reveal>
             <Reveal delay={120}>
