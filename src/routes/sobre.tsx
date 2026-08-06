@@ -318,7 +318,7 @@ function SobrePage() {
       {/* CTA FINAL */}
       <section className="py-32">
         <div className="container-editorial glass-panel px-8 md:px-16 py-20 text-center">
-          <div className="eyebrow">FOUNDERS EDITION</div>
+          <div className="eyebrow">&nbsp;</div>
           <h2 className="mt-6 text-[clamp(28px,4vw,52px)] font-light leading-[1.05] tracking-[-0.03em] max-w-3xl mx-auto text-balance">
             Sua história já começou.
             <br />
