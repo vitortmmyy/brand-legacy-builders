@@ -329,7 +329,7 @@ function SobrePage() {
           </p>
           <div className="mt-10 flex justify-center gap-3 flex-wrap">
             <Link to="/contato" className="btn-primary btn-shine">
-              Aplicar para Founders Edition <ArrowRight size={14} />
+              Aplicar Diagnóstico <ArrowRight size={14} />
             </Link>
             <Link to="/servicos" hash="solucoes" className="btn-ghost">Conhecer nossas soluções</Link>
           </div>
