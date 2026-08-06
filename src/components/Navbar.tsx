@@ -1,6 +1,8 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
+import wordmark from "@/assets/wezzen-wordmark.png.asset.json";
+
 
 const SOLUTIONS = [
   { to: "/servicos/foundation" as const, label: "WEZZEN FOUNDATION™", desc: "Fundamentos da marca institucional." },
