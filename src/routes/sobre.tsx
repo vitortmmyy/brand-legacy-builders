@@ -240,7 +240,7 @@ function SobrePage() {
             <Reveal delay={200}>
               <div className="relative aspect-[4/5] rounded-xl overflow-hidden bg-surface">
                 <img
-                  src={founderImg}
+                  src={founderImg.url}
                   alt="Fundador da WEZZEN SPORTS"
                   loading="lazy"
                   className="w-full h-full object-cover grayscale"
