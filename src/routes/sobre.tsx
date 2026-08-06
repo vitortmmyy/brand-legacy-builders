@@ -176,7 +176,7 @@ function SobrePage() {
           <div className="md:col-span-8">
             <Reveal>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                A metodologia WEZZEN™ nasceu da convergência entre branding institucional, cultura editorial, design estratégico e esporte de alto rendimento.
+                A metodologia Wezzen nasceu da convergência entre branding institucional, cultura editorial, design estratégico e esporte de alto rendimento.
               </p>
             </Reveal>
             <Reveal delay={120}>
