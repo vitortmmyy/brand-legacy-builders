@@ -232,7 +232,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={340}>
               <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Essa visão deu origem à metodologia WEZZEN™.
+                Essa visão deu origem à metodologia WEZZEN.
               </p>
             </Reveal>
           </div>
