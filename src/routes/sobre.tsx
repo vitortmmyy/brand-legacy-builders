@@ -170,7 +170,7 @@ function SobrePage() {
           <div className="md:col-span-4">
             <div className="eyebrow">Metodologia Proprietária</div>
             <h2 className="mt-4 text-3xl md:text-4xl font-light tracking-[-0.03em] leading-[1.1]">
-              Antes da execução, existe estratégia.
+              Antes da execução, existe&nbsp; a estratégia.
             </h2>
           </div>
           <div className="md:col-span-8">
