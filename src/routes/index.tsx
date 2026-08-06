@@ -155,7 +155,7 @@ function MarqueeSection() {
             Marcas e referências do universo esportivo.
           </h2>
           <p className="mt-4 text-sm text-muted-foreground max-w-xl mx-auto">
-            Construímos marcas preparadas para competir dentro e fora do esporte.
+            Construímos marcas pessoais preparadas para competir dentro e fora do esporte.
           </p>
         </Reveal>
       </div>
@@ -218,7 +218,7 @@ function MethodSection() {
 function CasesSection() {
   const cases = [
     { name: "Mackenzie Dern", role: "JIU-JITSU AND MMA CHAMPION", img: mackenzieImg.url },
-    { name: "Bia Mesquita",   role: "Jiu-Jitsu · Multi-Campeã Mundial", img: biaImg.url },
+    { name: "Bia Mesquita",   role: "JIU-JITSU · MULTIPLE WORLD CHAMPION", img: biaImg.url },
     { name: "Diogo Reis",     role: "Jiu-Jitsu · ADCC Champion", img: diogoImg.url },
   ];
   return (
@@ -227,9 +227,9 @@ function CasesSection() {
         <div className="grid md:grid-cols-12 gap-10 items-end mb-16">
           <div className="md:col-span-8">
             <Reveal>
-              <div className="eyebrow">Cases</div>
+              <div className="eyebrow">{"\n"}</div>
               <h2 className="mt-4 text-[clamp(32px,4vw,52px)] font-light tracking-[-0.03em] leading-[1.05] text-balance">
-                Resultados que validam a metodologia.
+                Cases
               </h2>
             </Reveal>
           </div>
@@ -263,9 +263,9 @@ function CasesSection() {
 
 function ServicesSection() {
   const plans = [
-    { name: "Starter",      price: "Sob consulta", desc: "Fundamentos essenciais para atletas em ascensão.", features: ["Diagnóstico de marca", "Identidade visual base", "Presença digital inicial"] },
-    { name: "Professional", price: "Sob consulta", desc: "Sistema completo para atletas em consolidação.", features: ["Estratégia integral", "Identidade visual completa", "Ecossistema digital", "Media assets"] , highlight: true },
-    { name: "Enterprise",   price: "Sob consulta", desc: "Arquitetura institucional para atletas de elite global.", features: ["Metodologia completa", "Sponsor readiness", "Produção editorial", "Acompanhamento contínuo"] },
+    { name: "FOUNDATION",   price: "Sob consulta", desc: "Fundamentos essenciais para atletas em ascensão.", features: ["Diagnóstico de marca", "Identidade visual base", "Presença digital inicial"] },
+    { name: "ASCENT",       price: "Sob consulta", desc: "Sistema completo para atletas em consolidação.", features: ["Estratégia integral", "Identidade visual completa", "Ecossistema digital", "Media assets"] , highlight: true },
+    { name: "LEGACY",       price: "Sob consulta", desc: "Arquitetura institucional para atletas de elite global.", features: ["Metodologia completa", "Sponsor readiness", "Produção editorial", "Acompanhamento contínuo"] },
   ];
   return (
     <section className="py-32">
@@ -407,7 +407,7 @@ function ResultsSection() {
           <div className="md:col-span-4">
             <Reveal delay={150}>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                A WEZZEN SPORTS™ ainda está em sua Founders Edition, mas nasce apoiada em anos de estudo, prática em branding e especialização no universo esportivo.
+                A WEZZEN SPORTS ainda está em sua Founders Edition, mas nasce apoiada em anos de estudo, prática em branding e especialização no universo esportivo.
               </p>
             </Reveal>
           </div>
