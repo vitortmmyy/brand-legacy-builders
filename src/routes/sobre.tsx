@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import founderImg from "../assets/founder.jpg";
+import founderImg from "../assets/founder-portrait.png.asset.json";
 import { Reveal } from "../components/Reveal";
 
 export const Route = createFileRoute("/sobre")({
@@ -240,7 +240,7 @@ function SobrePage() {
             <Reveal delay={200}>
               <div className="relative aspect-[4/5] rounded-xl overflow-hidden bg-surface">
                 <img
-                  src={founderImg}
+                  src={founderImg.url}
                   alt="Fundador da WEZZEN SPORTS"
                   loading="lazy"
                   className="w-full h-full object-cover grayscale"
