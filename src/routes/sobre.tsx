@@ -217,7 +217,7 @@ function SobrePage() {
             </Reveal>
             <Reveal delay={150}>
               <p className="mt-8 text-lg text-muted-foreground max-w-xl leading-relaxed">
-                A WEZZEN SPORTS™ nasceu da inquietação de transformar branding em infraestrutura para atletas.
+                A Wezzen Sports nasceu da inquietação de transformar branding em infraestrutura para atletas.
               </p>
             </Reveal>
             <Reveal delay={220}>
