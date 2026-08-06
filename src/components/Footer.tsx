@@ -8,7 +8,6 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4">
             <div className="text-[15px] font-semibold tracking-[0.14em]">
               WEZZEN<span className="text-muted-foreground font-light"> SPORTS</span>
-              <sup className="text-[9px] ml-0.5 text-subtle">™</sup>
             </div>
             <p className="mt-5 text-sm text-muted-foreground max-w-xs leading-relaxed">
               Arquitetura de marca para atletas que desejam construir legado, autoridade e valor de mercado.
