@@ -212,7 +212,7 @@ function SobrePage() {
             <Reveal>
               <div className="eyebrow">Fundador</div>
               <h2 className="mt-6 text-[clamp(32px,5.2vw,72px)] font-light leading-[1.02] tracking-[-0.035em] text-balance">
-                Conheça quem idealizou a <span className="text-muted-foreground">WEZZEN SPORTS™</span>.
+                Conheça quem idealizou a <span className="text-muted-foreground">WEZZEN SPORTS</span>.
               </h2>
             </Reveal>
             <Reveal delay={150}>
