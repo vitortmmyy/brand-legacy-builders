@@ -79,7 +79,7 @@ function SobrePage() {
       <section className="py-32">
         <div className="container-editorial grid md:grid-cols-12 gap-12">
           <div className="md:col-span-4">
-            <div className="eyebrow">Manifesto</div>
+            <div className="eyebrow">&nbsp;</div>
             <h2 className="mt-4 text-3xl md:text-4xl font-light tracking-[-0.03em] leading-[1.05]">
               Performance constrói resultados.
               <br />
