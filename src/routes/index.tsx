@@ -150,12 +150,12 @@ function MarqueeSection() {
     <section className="py-24 border-y border-white/[0.06]">
       <div className="container-editorial text-center">
         <Reveal>
-          <div className="eyebrow">Referências</div>
+          <div className="eyebrow"></div>
           <h2 className="mt-4 text-2xl md:text-3xl font-light tracking-tight max-w-2xl mx-auto">
             Performance vence lutas. Marca constrói carreira.
           </h2>
           <p className="mt-4 text-sm text-muted-foreground max-w-xl mx-auto">
-            Construímos marcas pessoais preparadas para competir dentro e fora do esporte.
+            
           </p>
         </Reveal>
       </div>
