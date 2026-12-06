@@ -1,4 +1,4 @@
-const MESSAGE = "Transformamos resultados em reputação.";
+const MESSAGE = "TRANSFORMAMOS RESULTADOS EM REPUTAÇÃO";
 
 export function LogoMarquee() {
   const items = Array.from({ length: 6 }, () => MESSAGE);
@@ -19,7 +19,7 @@ export function LogoMarquee() {
             {items.map((text, i) => (
               <span
                 key={i}
-                className="text-[13px] tracking-[0.32em] font-medium text-muted-foreground/70 hover:text-foreground transition-colors"
+                className="text-xl md:text-2xl tracking-[0.32em] font-medium text-muted-foreground/70 hover:text-foreground transition-colors"
               >
                 {text}
               </span>
