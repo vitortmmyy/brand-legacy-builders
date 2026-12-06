@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowDown, Plus, Minus, Compass, Layers, Sparkles, Radio, Camera, Handshake } from "lucide-react";
 import heroVideo from "../assets/hero.mp4.asset.json";
-import mackenzieImg from "../assets/mackenzie.png.asset.json";
+import mackenzieImg from "../assets/mackenzie-2.png.asset.json";
 import biaImg from "../assets/bia.png.asset.json";
 import diogoImg from "../assets/baby_shark.png.asset.json";
 import logomarkImg from "../assets/LOGOMARK.png.asset.json";
@@ -217,9 +217,9 @@ function MethodSection() {
 
 function CasesSection() {
   const cases = [
-    { name: "Mackenzie Dern", role: "JIU-JITSU AND MMA CHAMPION", img: mackenzieImg.url },
-    { name: "Bia Mesquita",   role: "JIU-JITSU · MULTIPLE WORLD CHAMPION", img: biaImg.url },
-    { name: "Diogo Reis",     role: "Jiu-Jitsu · ADCC Champion", img: diogoImg.url },
+    { name: "Mackenzie Dern", role: "JIU-JITSU AND MMA CHAMPION", img: mackenzieImg.url, full: true, color: true },
+    { name: "Bia Mesquita",   role: "JIU-JITSU · MULTIPLE WORLD CHAMPION", img: biaImg.url, full: false, color: false },
+    { name: "Diogo Reis",     role: "Jiu-Jitsu · ADCC Champion", img: diogoImg.url, full: false, color: false },
   ];
   return (
     <section className="py-32 border-t border-white/[0.06]">
@@ -244,7 +244,7 @@ function CasesSection() {
                     src={c.img}
                     alt={c.name}
                     loading="lazy"
-                    className="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-[1200ms] ease-out"
+                    className={`w-full h-full ${c.full ? "object-contain" : "object-cover"} ${c.color ? "" : "grayscale"} group-hover:scale-105 transition-transform duration-[1200ms] ease-out`}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-background via-background/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-6">
