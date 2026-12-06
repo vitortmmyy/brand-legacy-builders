@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowDown, Plus, Minus, Compass, Layers, Sparkles, Radio, Camera, Handshake } from "lucide-react";
 import heroVideo from "../assets/hero.mp4.asset.json";
 import mackenzieImg from "../assets/mackenzie-2.png.asset.json";
-import biaImg from "../assets/bia.png.asset.json";
+import biaImg from "../assets/bia-2.png.asset.json";
 import diogoImg from "../assets/baby_shark.png.asset.json";
 import logomarkImg from "../assets/LOGOMARK.png.asset.json";
 import { LogoMarquee } from "../components/Marquee";
@@ -218,7 +218,7 @@ function MethodSection() {
 function CasesSection() {
   const cases = [
     { name: "Mackenzie Dern", role: "JIU-JITSU AND MMA CHAMPION", img: mackenzieImg.url, full: true, color: true },
-    { name: "Bia Mesquita",   role: "JIU-JITSU · MULTIPLE WORLD CHAMPION", img: biaImg.url, full: false, color: false },
+    { name: "Bia Mesquita",   role: "JIU-JITSU · MULTIPLE WORLD CHAMPION", img: biaImg.url, full: true, color: true },
     { name: "Diogo Reis",     role: "Jiu-Jitsu · ADCC Champion", img: diogoImg.url, full: false, color: false },
   ];
   return (

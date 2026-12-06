@@ -9,28 +9,18 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SobreRouteImport } from './routes/sobre'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ServicosRouteImport } from './routes/servicos'
-import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ServicosLegacyRouteImport } from './routes/servicos.legacy'
-import { Route as ServicosFoundationRouteImport } from './routes/servicos.foundation'
+import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as ServicosRouteImport } from './routes/servicos'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SobreRouteImport } from './routes/sobre'
 import { Route as ServicosAscentRouteImport } from './routes/servicos.ascent'
+import { Route as ServicosFoundationRouteImport } from './routes/servicos.foundation'
+import { Route as ServicosLegacyRouteImport } from './routes/servicos.legacy'
 
-const SobreRoute = SobreRouteImport.update({
-  id: '/sobre',
-  path: '/sobre',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicosRoute = ServicosRouteImport.update({
-  id: '/servicos',
-  path: '/servicos',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContatoRoute = ContatoRouteImport.update({
@@ -38,14 +28,24 @@ const ContatoRoute = ContatoRouteImport.update({
   path: '/contato',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ServicosRoute = ServicosRouteImport.update({
+  id: '/servicos',
+  path: '/servicos',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicosLegacyRoute = ServicosLegacyRouteImport.update({
-  id: '/legacy',
-  path: '/legacy',
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SobreRoute = SobreRouteImport.update({
+  id: '/sobre',
+  path: '/sobre',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicosAscentRoute = ServicosAscentRouteImport.update({
+  id: '/ascent',
+  path: '/ascent',
   getParentRoute: () => ServicosRoute,
 } as any)
 const ServicosFoundationRoute = ServicosFoundationRouteImport.update({
@@ -53,9 +53,9 @@ const ServicosFoundationRoute = ServicosFoundationRouteImport.update({
   path: '/foundation',
   getParentRoute: () => ServicosRoute,
 } as any)
-const ServicosAscentRoute = ServicosAscentRouteImport.update({
-  id: '/ascent',
-  path: '/ascent',
+const ServicosLegacyRoute = ServicosLegacyRouteImport.update({
+  id: '/legacy',
+  path: '/legacy',
   getParentRoute: () => ServicosRoute,
 } as any)
 
@@ -133,25 +133,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sobre': {
-      id: '/sobre'
-      path: '/sobre'
-      fullPath: '/sobre'
-      preLoaderRoute: typeof SobreRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/servicos': {
-      id: '/servicos'
-      path: '/servicos'
-      fullPath: '/servicos'
-      preLoaderRoute: typeof ServicosRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contato': {
@@ -161,18 +147,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContatoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/servicos': {
+      id: '/servicos'
+      path: '/servicos'
+      fullPath: '/servicos'
+      preLoaderRoute: typeof ServicosRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/servicos/legacy': {
-      id: '/servicos/legacy'
-      path: '/legacy'
-      fullPath: '/servicos/legacy'
-      preLoaderRoute: typeof ServicosLegacyRouteImport
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sobre': {
+      id: '/sobre'
+      path: '/sobre'
+      fullPath: '/sobre'
+      preLoaderRoute: typeof SobreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/servicos/ascent': {
+      id: '/servicos/ascent'
+      path: '/ascent'
+      fullPath: '/servicos/ascent'
+      preLoaderRoute: typeof ServicosAscentRouteImport
       parentRoute: typeof ServicosRoute
     }
     '/servicos/foundation': {
@@ -182,11 +182,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicosFoundationRouteImport
       parentRoute: typeof ServicosRoute
     }
-    '/servicos/ascent': {
-      id: '/servicos/ascent'
-      path: '/ascent'
-      fullPath: '/servicos/ascent'
-      preLoaderRoute: typeof ServicosAscentRouteImport
+    '/servicos/legacy': {
+      id: '/servicos/legacy'
+      path: '/legacy'
+      fullPath: '/servicos/legacy'
+      preLoaderRoute: typeof ServicosLegacyRouteImport
       parentRoute: typeof ServicosRoute
     }
   }
