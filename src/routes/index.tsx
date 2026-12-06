@@ -229,7 +229,7 @@ function CasesSection() {
             <Reveal>
               <div className="eyebrow">{"\n"}</div>
               <h2 className="mt-4 text-[clamp(32px,4vw,52px)] font-light tracking-[-0.03em] leading-[1.05] text-balance">
-                Cases
+                Estudos de Marca
               </h2>
             </Reveal>
           </div>
