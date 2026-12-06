@@ -197,9 +197,6 @@ function MethodSection() {
                 <m.icon size={22} className="text-foreground/80" strokeWidth={1.4} />
                 <h3 className="mt-8 text-lg font-medium">{m.title}</h3>
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{m.desc}</p>
-                <div className="mt-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 text-xs text-muted-foreground flex items-center gap-2">
-                  Saiba mais <ArrowRight size={12} />
-                </div>
               </div>
             </Reveal>
           ))}
